@@ -1,0 +1,78 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+/* ---------------------------------------------------- */
+/* Fixed Scene Container */
+/* ---------------------------------------------------- */
+#scene-container {
+    position: fixed; /* Keep the scene fixed in the viewport */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ---------------------------------------------------- */
+/* Animated Elements */
+/* ---------------------------------------------------- */
+
+#background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, #87CEEB, #FFFFFF); /* Day Sky */
+    opacity: 0; /* Start invisible */
+}
+
+#building {
+    position: absolute;
+    width: 300px;
+    height: 400px;
+    background-color: #795548; /* Brown building */
+    bottom: -100px; /* Start below viewport */
+    border-radius: 10px 10px 0 0;
+    transform: scale(0.5); /* Start small */
+    opacity: 0;
+}
+
+#character {
+    position: absolute;
+    width: 60px;
+    height: 120px;
+    background-color: #008000; /* Green character */
+    bottom: -200px; /* Start far below viewport */
+    left: 20%;
+    border-radius: 50% 50% 0 0;
+    opacity: 0;
+}
+
+#sky-object {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #FFEB3B; /* Yellow Sun */
+    top: 10%;
+    right: -20%; /* Start off-screen to the right */
+    opacity: 0;
+}
+
+/* ---------------------------------------------------- */
+/* Scroll Inducer */
+/* ---------------------------------------------------- */
+#scroll-spacer {
+    /* This element is what creates the scrollbar. 
+       Its height determines the length of the animation. */
+    height: 300vh; 
+    padding-top: 50vh;
+    text-align: center;
+    color: #555;
+    background-color: transparent;
+}
